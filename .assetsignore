@@ -3,4 +3,5 @@
 .vscode
 .assetsignore
 wrangler.jsonc
+.wrangler
 v2/test
