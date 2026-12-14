@@ -1,0 +1,6 @@
+.git
+.gitignore
+.vscode
+.assetsignore
+wrangler.jsonc
+v2/test
