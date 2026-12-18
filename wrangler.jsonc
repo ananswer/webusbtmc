@@ -1,0 +1,28 @@
+{
+  "name": "webusbtmc",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Production: npx wrangler deploy
+  "routes": [
+    { "pattern": "webusbtmc.net", "custom_domain": true },
+    { "pattern": "www.webusbtmc.net", "custom_domain": true }
+  ],
+  "env": {
+    // Staging: npx wrangler deploy --env staging
+    "staging": {
+      "name": "webusbtmc-staging",
+      "routes": [
+        { "pattern": "staging.webusbtmc.net", "custom_domain": true }
+      ]
+    },
+    // Test: npx wrangler deploy --env test
+    "test": {
+      "name": "webusbtmc-test",
+      "workers_dev": true,
+      "routes": []
+    }
+  }
+}
